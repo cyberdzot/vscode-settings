@@ -1,0 +1,77 @@
+{
+    "files.encoding": "windows1251",
+    "editor.fontFamily": "'JetBrains Mono', Consolas, 'Courier New', monospace",
+    "files.autoSave": "afterDelay",
+    // скрываем многое из предпросмотра проводника чтобы не мазолило глаза
+    "files.exclude": {
+        "**/*.exe": true,
+        "**/*.pdb": true,
+        "**/*.dll": true,
+        "**/*.dmp": true,
+        "**/*.amx": true,
+        "**/*.xml": true,
+        "**/*.xsl": true,
+        "**/upgrader": true,
+        "**/platforms": true,
+        "**/npcmodes": true,
+        "**/models": true,
+        "**/components": true,
+        "**/plugins": true,
+        // "**/include/*.inc": true
+    },
+    // "workbench.colorCustomizations": {
+    //     "editor.background": "#0b0e14",
+    //     "editor.foreground": "#e0e6ed",
+    //     "activityBar.background": "#07090e",
+    //     "sideBar.background": "#090c10",
+    //     "statusBar.background": "#05070a"
+    // },
+    "editor.tokenColorCustomizations": {
+        "functions": "#c5c58d",
+        // "strings": "#da883c",
+        "textMateRules": [
+            {
+                "name": "Внутренности функции (amount, x, типы данных)",
+                "scope": [
+                    "meta.parens.c",
+                    "meta.block.c"
+                ],
+                "settings": {
+                    "foreground": "#cccccc"
+                }
+            },
+            {
+                "name": "Ключевое слово создания переменных (new)",
+                "scope": [
+                    "storage.type.c",
+                    "keyword.other.preprocessor.c",
+                    "keyword.other.preprocessor.define.c"
+                ],
+                "settings": {
+                    "foreground": "#e96747",
+                    "fontStyle": "bold" // Можно сделать жирным для акцента
+                }
+            },
+            {
+                "name": "Названия препроцессорных директив",
+                "scope": [
+                    "meta.preprocessor.directive.c",
+                    "entity.name.constant.preprocessor.c",
+                    "variable.macro.undef.c"
+                ],
+                "settings": {
+                    "foreground": "#569CD6",
+                    "fontStyle": "bold" // Можно сделать жирным для акцента
+                }
+            },
+            {
+                "name": "Цвет include",
+                "scope": "keyword.other.preprocessor.include.c",
+                "settings": {
+                    "foreground": "#815aad",
+                    "fontStyle": "bold" // Можно сделать жирным для акцента
+                }
+            }
+        ]
+    }
+}
